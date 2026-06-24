@@ -1,0 +1,6 @@
+node_modules/
+.env
+prisma/inventario.db
+prisma/inventario.db-journal
+/generated/prisma
+*.log
